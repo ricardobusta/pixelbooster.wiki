@@ -5,6 +5,7 @@
 * Transfer image from canvas to edit area
 * Transfer image from edit area to canvas
 * Pencil Tool
+* Color Pick
 * Saving image (png, jpg, bmp) (done)
 * 32 color bit image format only (done)
 
@@ -20,9 +21,18 @@
 * Copy
 * Paste
 
+### Version 0.2
+
+* Show grid
+* Show Divisions
+* Change Image Size
+* Resize
+* Shift Selection
+
 ### Version 1.0
 
 * Different image formats (8 bit indexed and 32 bit)
+* Palette Modes (Indexed, 32 bit)
 * Animate Sprites
 * Undo
 * Redo

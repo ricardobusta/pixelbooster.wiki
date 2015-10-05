@@ -36,3 +36,13 @@
 * Animate Sprites
 * Undo
 * Redo
+
+### Version 2.0
+
+* Project File Format
+* Multi Layer edit mode
+
+### Still Planning
+
+* Animation Export (.gif)
+* Voxel Image Editor

@@ -2,12 +2,15 @@
 
 * Create new images (done)
 * Load existing images (done)
-* Transfer image from canvas to edit area
-* Transfer image from edit area to canvas
+* Transfer image from canvas to edit area (done)
+* Transfer image from edit area to canvas (done)
 * Pencil Tool
 * Color Pick
-* Saving image (png, jpg, bmp) (done)
+* Saving image (png, jpg, bmp)
 * 32 color bit image format only (done)
+* Language Options (Portuguese and English only for now) (done)
+* Setting tile size (done)
+* Toggle Transparency from pick and paste mode.
 
 ### Version 0.1
 

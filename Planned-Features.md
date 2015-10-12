@@ -11,6 +11,7 @@
 * Language Options (Portuguese and English only for now) (done)
 * Setting tile size (done)
 * Toggle Transparency from pick and paste mode.
+* Save app state through multiple executions. (done)
 
 ### Version 0.1
 

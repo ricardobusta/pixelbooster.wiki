@@ -1,1 +1,25 @@
-### Version 0.0
+### Version 0.0 alpha (02/dec/2015)
+
+* Create new images
+* Load existing images
+* Transfer image from canvas to edit area
+* Transfer image from edit area to canvas
+* Pencil Tool
+* Color Pick
+* Save image (png, jpg, bmp)
+* 32 color bit image format only
+* Language Options (Portuguese and English only for now)
+* Set tile size
+* Toggle Transparency from pick and paste mode.
+* Save app state through multiple executions.
+* Basic Static Color Palette
+
+### Version 0.01 alpha (03/dec/2015)
+
+* Fixes a bunch of bugs
+** Zoom x1 not drawing
+** 
+* Line Tool 
+* Ellipse Tool 
+* Rectangle Tool 
+* Flood Fill (Bucket) Tool 

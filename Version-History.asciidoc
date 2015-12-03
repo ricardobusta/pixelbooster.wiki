@@ -18,7 +18,8 @@
 
 * Fixes a bunch of bugs
 ** Zoom x1 not drawing
-** 
+** Window title not displaying the version
+** Pencil tool skipping some pixels
 * Line Tool 
 * Ellipse Tool 
 * Rectangle Tool 
